@@ -1,3 +1,1 @@
-Welcome to the unagauchada wiki!
-
-sssssssssssssssssssssss
+Welcome to the unaGauchada wiki!
