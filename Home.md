@@ -6,4 +6,4 @@
 * Integrantes: Lucas Belenda, Franco Borrelli, Pedro Brost.
 
 
-* [Entregas](https://github.com/pedrobrost/unaGauchada/wiki/Entregas)
+##  [Entregas](https://github.com/pedrobrost/unaGauchada/wiki/Entregas)
