@@ -1,7 +1,7 @@
 # Una Gauchada
 
 ## Informacion del Grupo
-* Nombre del grupo: bSoftware Solutions.
+* Nombre del grupo: bSoftwareSolutions.
 * Número de Grupo: 4
 * Integrantes: Lucas Belenda, Franco Borrelli, Pedro Brost.
 
