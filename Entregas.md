@@ -15,7 +15,7 @@
 
 # Entrega 2
 
-
+* [DER](https://drive.google.com/file/d/0B4QxYUEq6d0XSjRuZE9RU0o5UGc/view?usp=sharing)
 
 
 # Entrega 3
