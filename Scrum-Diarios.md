@@ -19,3 +19,10 @@
 * **¿En que se va a trabajar hoy?**: .                        
 
 * **¿Que dificultades/problemas hubo?**: .
+
+### 26/05/2017
+* **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario.
+                        
+* **¿En que se va a trabajar hoy?**: Se realizará la validación de campos de una publicación, se intentará reparar la validación de edad al registrarse y comenzará el desarrollo del sistema de créditos.                        
+
+* **¿Que dificultades/problemas hubo?**: Se cambió el modelo de la base de datos para que los créditos iniciales funcionen correctamente. Se modelaron "transacciones" y "motivos". Aparecieron problemas en la validación de edad al registrarse. Problemas al intentar subir imágenes a la base de datos.
