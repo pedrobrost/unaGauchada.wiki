@@ -7,18 +7,18 @@
 * **¿Que dificultades/problemas hubo?**: Problemas asociados con dificultades específicas del framework. Dificultad entre los miembros del equipo para la toma de decisiones de cuestiones relacionadas con el diseño visual.
 
 ### 23/05/2017
-* **¿En que se trabajo Ayer?** : .
+* **¿En que se trabajo Ayer?** : Se separó el desarrollo del sistema en "vista" y "modelo" para mejor manejo del equipo, comenzó el desarrollo del sistema de inicio de sesión.
                         
-* **¿En que se va a trabajar hoy?**: .                        
+* **¿En que se va a trabajar hoy?**: Pequeños arreglos en la entidad publicación, creación del footer de la pagina, edición la barra de navegación, comenzará del desarrollo del registro de usuarios, se finalizará el sistema de inicio de sesión.                        
 
-* **¿Que dificultades/problemas hubo?**: .
+* **¿Que dificultades/problemas hubo?**: Problemas con la creación de usuarios administradores, se necesitó consultar a personal externo.
 
 ### 24/05/2017
 * **¿En que se trabajo Ayer?** : .
                         
-* **¿En que se va a trabajar hoy?**: .                        
+* **¿En que se va a trabajar hoy?**: Se modificará el Jumbotron de la pagina, reparación de pequeño error en el inicio de sesión, cambiar los iconos del menu administrador y modificaciones en los estilos.                        
 
-* **¿Que dificultades/problemas hubo?**: .
+* **¿Que dificultades/problemas hubo?**: -- .
 
 ### 26/05/2017
 * **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario.
