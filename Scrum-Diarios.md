@@ -14,14 +14,14 @@
 * **¿Que dificultades/problemas hubo?**: Problemas con la creación de usuarios administradores, se necesitó consultar a personal externo.
 
 ### 24/05/2017
-* **¿En que se trabajo Ayer?** : .
+* **¿En que se trabajo Ayer?** : se modificó la entidad publicación, se creó el footer con información de contacto, se desarrolló el registro de usuarios y se terminó el sistema de inicio de sesión.
                         
 * **¿En que se va a trabajar hoy?**: Se modificará el Jumbotron de la pagina, reparación de pequeño error en el inicio de sesión, cambiar los iconos del menu administrador y modificaciones en los estilos.                        
 
 * **¿Que dificultades/problemas hubo?**: -- .
 
 ### 25/05/2017
-* **¿En que se trabajo Ayer?** : .
+* **¿En que se trabajo Ayer?** : se reparó el bug de inicio de sesión, modificaciones generales en iconos y estilos.
                         
 * **¿En que se va a trabajar hoy?**:.                        
 
