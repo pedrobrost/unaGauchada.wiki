@@ -20,6 +20,14 @@
 
 * **¿Que dificultades/problemas hubo?**: -- .
 
+### 25/05/2017
+* **¿En que se trabajo Ayer?** : .
+                        
+* **¿En que se va a trabajar hoy?**:.                        
+
+* **¿Que dificultades/problemas hubo?**:.
+
+
 ### 26/05/2017
 * **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario.
                         
