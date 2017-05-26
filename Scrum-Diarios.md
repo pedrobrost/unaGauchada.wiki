@@ -9,12 +9,12 @@
 ### 23/05/2017
 * **¿En que se trabajo Ayer?** : Se separó el desarrollo del sistema en "vista" y "modelo" para mejor manejo del equipo, comenzó el desarrollo del sistema de inicio de sesión.
                         
-* **¿En que se va a trabajar hoy?**: Pequeños arreglos en la entidad publicación, creación del footer de la pagina, edición la barra de navegación, comenzará del desarrollo del registro de usuarios, se finalizará el sistema de inicio de sesión.                        
+* **¿En que se va a trabajar hoy?**: Pequeños arreglos en la entidad publicación, creación del footer de la pagina, edición la barra de navegación, comenzará del desarrollo del registro de usuarios, se finalizará el sistema de inicio de sesión se revisarán aspectos de diseño.                        
 
 * **¿Que dificultades/problemas hubo?**: Problemas con la creación de usuarios administradores, se necesitó consultar a personal externo.
 
 ### 24/05/2017
-* **¿En que se trabajo Ayer?** : se modificó la entidad publicación, se creó el footer con información de contacto, se desarrolló el registro de usuarios y se terminó el sistema de inicio de sesión.
+* **¿En que se trabajo Ayer?** : Se modificó la entidad publicación, se creó el footer con información de contacto, se desarrolló el registro de usuarios y se terminó el sistema de inicio de sesión.
                         
 * **¿En que se va a trabajar hoy?**: Se modificará el Jumbotron de la pagina, reparación de pequeño error en el inicio de sesión, cambiar los iconos del menu administrador y modificaciones en los estilos.                        
 
@@ -23,9 +23,9 @@
 ### 25/05/2017
 * **¿En que se trabajo Ayer?** : se reparó el bug de inicio de sesión, modificaciones generales en iconos y estilos.
                         
-* **¿En que se va a trabajar hoy?**:.                        
+* **¿En que se va a trabajar hoy?**: Se trabajará en las validaciones de iniciar sesión y registrarse, creación de publicaciones y el diseño de las mísmas.                        
 
-* **¿Que dificultades/problemas hubo?**:.
+* **¿Que dificultades/problemas hubo?**: --.
 
 
 ### 26/05/2017
