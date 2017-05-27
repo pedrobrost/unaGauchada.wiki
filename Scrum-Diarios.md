@@ -27,10 +27,16 @@
 
 * **¿Que dificultades/problemas hubo?**: --.
 
-
 ### 26/05/2017
 * **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario.
                         
 * **¿En que se va a trabajar hoy?**: Se realizará la validación de campos de una publicación, se intentará reparar la validación de edad al registrarse y comenzará el desarrollo del sistema de créditos.                        
 
 * **¿Que dificultades/problemas hubo?**: Se cambió el modelo de la base de datos para que los créditos iniciales funcionen correctamente. Se modelaron "transacciones" y "motivos". Aparecieron problemas en la validación de edad al registrarse. Problemas al intentar subir imágenes a la base de datos.
+
+### 27/05/2017
+* **¿En que se trabajo Ayer?** : Se comenzó la pagina "compra de créditos", se terminaron validaciones, modificación de aspectos visuales en general, implementación de imágenes por defecto, se realizó la vista de categorías, logros, ciudades. .
+                        
+* **¿En que se va a trabajar hoy?**: Se trabajará sobre la compra de créditos, modificación de aspectos visuales aplicando las regas de Nielsen, paginación de las gauchadas .                        
+
+* **¿Que dificultades/problemas hubo?**: Problemas relacionados con la carga de imágenes .
