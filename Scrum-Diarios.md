@@ -40,3 +40,10 @@
 * **¿En que se va a trabajar hoy?**: Se trabajará sobre la compra de créditos, modificación de aspectos visuales aplicando las regas de Nielsen, paginación de las gauchadas .                        
 
 * **¿Que dificultades/problemas hubo?**: Problemas relacionados con la carga de imágenes .
+
+### 29/05/2017
+* **¿En que se trabajo Ayer?** : se realizó el sistema de compra de creditos, se implementó sistema de paginación para las publicaciones y se realizaron modificaciones visuales aplicando las reglas de Nielsen .
+                        
+* **¿En que se va a trabajar hoy?**: Se cargarán en la base de datos las localidades, mejoras en la navbar, creación de diferentes validaciones .                        
+
+* **¿Que dificultades/problemas hubo?**: Dificultades al implementar el algoritmo de paginación (solucionado).
