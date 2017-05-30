@@ -47,3 +47,10 @@
 * **¿En que se va a trabajar hoy?**: Se cargarán en la base de datos las localidades, mejoras en la navbar, creación de diferentes validaciones .                        
 
 * **¿Que dificultades/problemas hubo?**: Dificultades al implementar el algoritmo de paginación (solucionado).
+
+### 30/05/2017
+* **¿En que se trabajo Ayer?** :Se termino el diseño de la compra de creditos, se cargaron las ciudades en la base de datos, se trabajo en los permisos de los diferentes tipos de usuarios .
+                        
+* **¿En que se va a trabajar hoy?**: Se va a terminar la gestion de permisos y la validación de la compra de creditos .                        
+
+* **¿Que dificultades/problemas hubo?**: Demora en las soluciones debido a diferentes problemas que surgieron a lo largo del desarrollo .
