@@ -56,8 +56,8 @@
 * **¿Que dificultades/problemas hubo?**: Demora en las soluciones debido a diferentes problemas que surgieron a lo largo del desarrollo .
 
 ### 31/05/2017
-* **¿En que se trabajo Ayer?** : .
+* **¿En que se trabajo Ayer?** : Se desarrolló el sistema de compra de créditos y la visualización de los comentarios de las publicaciones y sus respuestas, junto con el "comando" que permite testear ésta funcionalidad .
                         
 * **¿En que se va a trabajar hoy?**: Se realizará una pantalla de verificación para la compra de créditos, pequeñas modificaciones visuales, se van a evaluar las distintas funcionalidades del sistema  .                        
 
-* **¿Que dificultades/problemas hubo?**:  .
+* **¿Que dificultades/problemas hubo?**: Dificultades en las validaciones correspondientes a la compra de créditos, problemas al intentar implementar jerarquias en Doctrine para los comentarios .
