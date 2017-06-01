@@ -25,10 +25,10 @@
                         
 * **¿En que se va a trabajar hoy?**: Se trabajará en las validaciones de iniciar sesión y registrarse, creación de publicaciones y el diseño de las mísmas.                        
 
-* **¿Que dificultades/problemas hubo?**: --.
+* **¿Que dificultades/problemas hubo?**: Problemas con JQuery .
 
 ### 26/05/2017
-* **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario.
+* **¿En que se trabajo Ayer?** : Se terminó de implementar el modelo de la base de datos, se desarrolló el sistema de créditos iniciales para el usuario, se terminó el diseño de la pantalla principal del sitio junto con el listado de publicaciones del mismo. Adicionalmente se terminó el diseño de como se visualiza una publicación en detalle. Se comenzó a hablar sobre los comentarios.
                         
 * **¿En que se va a trabajar hoy?**: Se realizará la validación de campos de una publicación, se intentará reparar la validación de edad al registrarse y comenzará el desarrollo del sistema de créditos.                        
 
