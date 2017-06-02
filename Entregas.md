@@ -21,4 +21,7 @@
 
 # Entrega 3
 * [PGP](https://docs.google.com/document/d/1lL__iVYBGewL-R2SAABuQKMXUpNwP33ljiZDwzJIUWg/edit?usp=sharing)
+
+* [PGP Corregido](https://docs.google.com/document/d/1RteYo0ofooxAHUVCu8hMcaY4KCqXXXovm7rvH2v1vF0/edit?usp=sharing)
+
 * [Riesgos](https://docs.google.com/document/d/13uJHqRMlU0zISrvMfHOd-Hz84mwmxYxvbov5As_6em4/edit?usp=sharing)
