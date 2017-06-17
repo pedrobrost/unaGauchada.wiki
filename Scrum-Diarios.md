@@ -61,3 +61,13 @@
 * **¿En que se va a trabajar hoy?**: Se realizará una pantalla de verificación para la compra de créditos, pequeñas modificaciones visuales, se harán evaluaciones de las distintas funcionalidades del sistema  .                        
 
 * **¿Que dificultades/problemas hubo?**: Dificultades en las validaciones correspondientes a la compra de créditos, problemas al intentar implementar jerarquias en Doctrine para los comentarios .
+
+***
+
+### 16/06/2017
+* **¿En que se trabajo Ayer?** : --
+                        
+* **¿En que se va a trabajar hoy?**: Se realizarán tareas de refactoring para mejorar el código  y se hablara sobre como se realizaran las nuevas funcionalidades a desarrollar.                      
+
+* **¿Que dificultades/problemas hubo?**: --
+
