@@ -74,7 +74,7 @@
 ### 17/06/2017
 * **¿En que se trabajo Ayer?** : Ayer se comenzaron a realizar las tareas de refactorización del código. Se mejoraron aspectos relacionados con la navbar, los comentarios de las publicaciones y el css de las diferentes páginas.
                         
-* **¿En que se va a trabajar hoy?**: Hoy se buscara finalizar con estas tareas de refactorización así como también se intentará comenzar con el desarrollo de las funcionalidades de "comentar una publicación" y "buscar".                     
+* **¿En que se va a trabajar hoy?**: Hoy se buscara finalizar con las tareas de refactorización así como también se intentará comenzar con el desarrollo de las funcionalidades "comentar una publicación" y "buscar".                     
 
 * **¿Que dificultades/problemas hubo?**: Hubieron problemas a la hora de entender parte del código a refactorizar. 
 
