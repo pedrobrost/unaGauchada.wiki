@@ -78,3 +78,10 @@
 
 * **¿Que dificultades/problemas hubo?**: Hubieron problemas a la hora de entender parte del código a refactorizar. 
 
+### 18/06/2017
+* **¿En que se trabajo Ayer?** : Se siguió trabajando en el refactoring de los css. Se terminó el diseño visual de las pantallas "mi perfil" y "editar datos personales". Se empezó a trabajar a su vez en las pantallas de "buscar" y "lista de postulados".
+                        
+* **¿En que se va a trabajar hoy?**: Hoy se buscara terminar con los aspectos visuales relacionados con las dos pantallas anteriores así como también se trabajará en las validaciones de "editar datos personales".              
+
+* **¿Que dificultades/problemas hubo?**: Problemas relacionados con la toma de decisiones en cuanto al diseño visual de las pantallas.
+
