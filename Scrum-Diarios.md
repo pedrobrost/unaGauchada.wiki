@@ -85,3 +85,17 @@
 
 * **¿Que dificultades/problemas hubo?**: Problemas relacionados con la toma de decisiones en cuanto al diseño visual de las pantallas.
 
+### 19/06/2017
+* **¿En que se trabajo Ayer?** : Se termino la vista de las pantallas editar datos personales (junto con sus validaciones) y se mejoraron aspectos relacionados con la vista de "mi perfil". Se comenzó a trabajar en la vista de las historias "buscar publicación" y "ver postulados". 
+                        
+* **¿En que se va a trabajar hoy?**: Se terminará la vista de las dos historias previamente mencionadas y se buscará iniciar con los aspectos relacionados con la creación y respuesta de comentarios.             
+
+* **¿Que dificultades/problemas hubo?**: --
+
+### 20/06/2017
+* **¿En que se trabajo Ayer?** : Ayer se termino con la vista de "ver postulados", "buscar publicación" y "ver mis ayudas". Se agregaron mensajes plantillas para los mensajes pop-up y modales para poder reutilizarlos. Se modifico el css de las paginas ya finalizadas para que sean responsive. Se trabajó en el javascript relacionado con los comentarios, respuestas y postulaciones. Se agregaran detalles relacionados a la vista en las pantallas ya finalizadas.
+                        
+* **¿En que se va a trabajar hoy?**: Hoy se buscará mejorar y agregar detalles en las pantallas ya realizadas.
+
+* **¿Que dificultades/problemas hubo?**: Problemas relacionados con el javascript para hacer funcionar los botones "postularse", "comentar" y "responder".
+
