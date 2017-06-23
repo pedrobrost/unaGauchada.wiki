@@ -112,3 +112,10 @@
 * **¿En que se va a trabajar hoy?**: Se modificará la forma en que se sube una imagen en "modificar datos personales", se agregarán botones de retorno en las pagina "buscar" y "ver postulados", se agregará el mensaje de "no se encontraron resultados" en la pagina "buscar", se cambiará el campo para postularse por un modal. 
 
 * **¿Que dificultades/problemas hubo?**: --
+
+### 22/06/2017
+* **¿En que se trabajo Ayer?** : Se trabajo en la funcionalidad "comentar gauchada" y "responder comentarios". Se realizaron las modificaciones planeadas.
+                        
+* **¿En que se va a trabajar hoy?**: Hoy se trabajará en el editar datos personales. 
+
+* **¿Que dificultades/problemas hubo?**: --
