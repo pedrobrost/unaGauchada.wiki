@@ -113,7 +113,7 @@
 
 * **¿Que dificultades/problemas hubo?**: --
 
-### 22/06/2017
+### 23/06/2017
 * **¿En que se trabajo Ayer?** : Se trabajo en la funcionalidad "comentar gauchada" y "responder comentarios". Se realizaron las modificaciones planeadas.
                         
 * **¿En que se va a trabajar hoy?**: Hoy se trabajará en el editar datos personales. 
