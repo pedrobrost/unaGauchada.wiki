@@ -119,3 +119,10 @@
 * **¿En que se va a trabajar hoy?**: Hoy se trabajará en el editar datos personales. 
 
 * **¿Que dificultades/problemas hubo?**: --
+
+### 24/06/2017
+* **¿En que se trabajo Ayer?** : Ayer se finalizaron las historias editar datos personales, comentar, responder comentario y postularse para una postulacion. 
+                        
+* **¿En que se va a trabajar hoy?**: Hoy se trabajará en las historias ver postulados de una publicacion, elegir que usuario me ayudará y calificar al gaucho elegido. Se buscara mejorar aspectos visuales relacionados con las mismas asi como tambien comenzar la parte del backend.
+
+* **¿Que dificultades/problemas hubo?**: Desacuerdo respecto al diseño visual.
