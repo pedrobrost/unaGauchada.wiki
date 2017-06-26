@@ -121,8 +121,24 @@
 * **¿Que dificultades/problemas hubo?**: --
 
 ### 24/06/2017
-* **¿En que se trabajo Ayer?** : Ayer se finalizaron las historias editar datos personales, comentar, responder comentario y postularse para una postulacion. 
+* **¿En que se trabajo Ayer?** : Ayer se finalizaron las historias editar datos personales, comentar, responder comentario y postularse para una postulación. 
                         
-* **¿En que se va a trabajar hoy?**: Hoy se trabajará en las historias ver postulados de una publicacion, elegir que usuario me ayudará y calificar al gaucho elegido. Se buscara mejorar aspectos visuales relacionados con las mismas asi como tambien comenzar la parte del backend.
+* **¿En que se va a trabajar hoy?**: Hoy se trabajará en las historias ver postulados de una publicación, elegir que usuario me ayudará y calificar al gaucho elegido. Se buscara mejorar aspectos visuales relacionados con las mismas asi como tambien comenzar la parte del backend.
 
 * **¿Que dificultades/problemas hubo?**: Desacuerdo respecto al diseño visual.
+
+### 25/06/2017
+* **¿En que se trabajo Ayer?** : Se terminaron las historias ver postulados y calificar. Se empezó a trabajar en el envio por mail de los datos de contacto. Se trabajaron en mejoras.
+
+* **¿En que se va a trabajar hoy?**: Hoy se tratara de finalizar con la historia elegir gaucho, enfocándonos en el envio del mail. Se trabajará también en el diseño del mismo. Se trabajará en las historias "ver mis postulaciones" y "buscar".
+
+* **¿Que dificultades/problemas hubo?**: Dificultad para la realización del envió del mail. 
+
+### 26/06/2017
+* **¿En que se trabajo Ayer?** : Se finalizó con la historia elegir postulante. Se mejoró un detalle visual en "editar datos personales" y se arregló un problema de validación en dicha página. Se realizaron los merges correspondientes a las features finalizadas a la rama develop. 
+
+* **¿En que se va a trabajar hoy?**: Se continuará trabajando en las historias "buscar" y "ver mis postulaciones".
+
+* **¿Que dificultades/problemas hubo?**: Inconvenientes a la hora de realizar las consultas para la búsqueda de publicaciones.
+
+
