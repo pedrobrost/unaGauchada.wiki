@@ -141,4 +141,18 @@
 
 * **¿Que dificultades/problemas hubo?**: Inconvenientes a la hora de realizar las consultas para la búsqueda de publicaciones.
 
+### 27/06/2017
+* **¿En que se trabajo Ayer?** : Se terminaron las historias de usuarios correspondientes al sprint 2.
+
+* **¿En que se va a trabajar hoy?**: Se hará un repaso general, tratando de realizar los casos de prueba correspondientes.
+
+* **¿Que dificultades/problemas hubo?**: Aparecieron bugs inesperados.
+
+
+### 28/06/2017
+* **¿En que se trabajo Ayer?** : Se probó la pagina en su totalidad.
+
+* **¿En que se va a trabajar hoy?**: Se prepará la base de datos con los casos de prueba necesarios para el sprint.
+
+* **¿Que dificultades/problemas hubo?**: Aparecieron más bugs inesperados.
 
