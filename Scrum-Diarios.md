@@ -156,3 +156,83 @@
 
 * **¿Que dificultades/problemas hubo?**: Aparecieron más bugs inesperados.
 
+
+### 12/07/2017
+* **¿En que se trabajo Ayer?** : --
+
+* **¿En que se va a trabajar hoy?**: Se empezará a trabajar en la pantalla editar publicación. Se verán los problemas de la pantalla de editar datos personales.
+
+* **¿Que dificultades/problemas hubo?**: --
+
+
+### 14/07/2017
+* **¿En que se trabajo Ayer?** : Se trabajó en el aspecto visual de la pantalla de editar publicación. Se solucionaron los problemas de validación en la pantalla editar datos personales. Se agregó el campo para ingresar la contraseña actual de acuerdo a lo especificado por el cliente.
+
+* **¿En que se va a trabajar hoy?**: Se investigarán las alternativas sobre cómo realizar la pantalla de lo logros del usuario. Se corroborará de que no existan errores en la visualización de la pantalla de editar publicación y en la de ver mis publicaciones.
+
+* **¿Que dificultades/problemas hubo?**: --
+
+
+### 16/07/2017
+* **¿En que se trabajo Ayer?** : Se solucionaron problemas en la visualización de la pantalla de editar publicación.
+
+* **¿En que se va a trabajar hoy?**: Se trabajará en las pantallas de agregar/modificar/eliminar categorías y en las de reportes de usuarios y ganancias.
+
+* **¿Que dificultades/problemas hubo?**: Desacuerdo sobre cómo hacer la pantalla de logros.
+
+
+### 17/07/2017
+* **¿En que se trabajo Ayer?** : Se investigó y se utilizó una tabla para la realización de las pantallas de categorías y los reportes de usuarios y ganancias.
+
+* **¿En que se va a trabajar hoy?**: Se seguirá trabajando en las pantallas correspondientes a las categorías y a los reportes.
+
+* **¿Que dificultades/problemas hubo?**: Hubo problemas con el js que ralentizaron la tarea.
+
+
+### 18/07/2017
+* **¿En que se trabajo Ayer?** : Se realizaron las validaciones sobre las categorías.
+
+* **¿En que se va a trabajar hoy?**: Se refactorizarán distintos aspectos del código actual. Se modificarán distintos aspectos visuales generales sobre las pantallas ya trabajadas.
+
+* **¿Que dificultades/problemas hubo?**: Problemas en la toma de decisiones de aspectos visuales para las pantallas correspondientes a las categorías y logros.
+
+  
+### 19/07/2017
+* **¿En que se trabajo Ayer?** : Se solucionaron problemas visuales en ver favores publicados y en editar publicación.
+Retoques visuales generales en las pantallas diseñadas. Se modificó la navbar del admin para las nuevas pantallas.
+
+* **¿En que se va a trabajar hoy?**: Se evaluarán opciones sobre cómo realizar la pantalla de administración de logros.  
+
+* **¿Que dificultades/problemas hubo?**: --
+
+
+### 20/07/2017
+* **¿En que se trabajo Ayer?** : Se investigaron distintas opciones para la visualización de la pantalla de administración de logros.
+
+* **¿En que se va a trabajar hoy?**: Se trabajará en la pantalla de logros y en la de categorías.
+
+* **¿Que dificultades/problemas hubo?**: Todavía no se tiene muy en claro cómo se manejarán las altas, bajas y modificaciones de los logros.
+
+
+### 22/07/2017
+* **¿En que se trabajo Ayer?** : Se avanzó con la parte visual de administrar logros. Se trabajó en la validación de la misma (logros con el mismo nombre, chequeo de rango válido) y se le dió funcionalidad a los botones. Se incorporó la funcionalidad que permite cambiar el icono asociado al logro.
+
+* **¿En que se va a trabajar hoy?**: Se trabajará en la funcionalidad de editar publicación.
+
+* **¿Que dificultades/problemas hubo?**: Problemas relacionados con jquery y javascript. Dificultad para realizar el funcionamiento dinámico de la tabla de administración de logros.
+
+
+### 23/07/2017
+* **¿En que se trabajo Ayer?** : Se avanzó con la funcionalidad de la pantalla de editar publicación.
+
+* **¿En que se va a trabajar hoy?**: Se trabajará en el cambiar contraseña a fin de que esta funcionalidad solicite la contraseña anterior para poder hacer el cambio.
+
+* **¿Que dificultades/problemas hubo?**: Problemas con el botón deshacer y el input de select2.
+
+
+### 24/07/2017
+* **¿En que se trabajo Ayer?** : Se terminó la parte funcional del cambiar contraseña, de manera tal que ahora pide la contraseña actual del usuario.
+
+* **¿En que se va a trabajar hoy?**: Se seguirá trabajando en las pantallas de categorías y logros en cuanto al diseño.
+
+* **¿Que dificultades/problemas hubo?**: Hubo inconvenientes con el hasheo de la contraseña ingresada por el usuario para su chequeo con la actual.
