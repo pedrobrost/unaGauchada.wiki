@@ -156,6 +156,7 @@
 
 * **¿Que dificultades/problemas hubo?**: Aparecieron más bugs inesperados.
 
+***
 
 ### 12/07/2017
 * **¿En que se trabajo Ayer?** : --
