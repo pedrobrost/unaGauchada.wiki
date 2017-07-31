@@ -237,3 +237,29 @@ Retoques visuales generales en las pantallas diseñadas. Se modificó la navbar 
 * **¿En que se va a trabajar hoy?**: Se seguirá trabajando en las pantallas de categorías y logros en cuanto al diseño.
 
 * **¿Que dificultades/problemas hubo?**: Hubo inconvenientes con el hasheo de la contraseña ingresada por el usuario para su chequeo con la actual.
+
+
+### 25/07/2017
+* **¿En que se trabajo Ayer?** : Se trabajó en las pantallas de categorías y de logros. Hubieron mejoras en la forma de mostrar los errores de validación. Se arreglaron varios bugs que no se habían notado antes. Implementación del formulario dinámico de logros.
+
+* **¿En que se va a trabajar hoy?**: Se comenzará con la implementación funcional de la pantalla de administración de logros. Se seguirá con el diseño de las pantallas de reporte de ganancias y calificación y de modificación de costo de los créditos.
+
+* **¿Que dificultades/problemas hubo?**: --
+
+
+### 27/07/2017
+* **¿En que se trabajo Ayer?** : Se trabajó en las pantallas de reporte de ganancias y calificación y de modificación de costo de los créditos. Se realizaron modificaciones visuales y la implementación de los mismos. Se realizaron pruebas de testeo generales. Se trabajó en la pantalla de administración de logros.
+
+* **¿En que se va a trabajar hoy?**: Hoy se harán correcciones de errores y mejoras sobre la modificación de costos de cerditos, se buscará terminar con dicha historia.
+
+* **¿Que dificultades/problemas hubo?**: Inconvenientes con la utilización del DateRangePicker para la selección del intervalo de fechas en el reporte de ganancias. Desacuerdo sobre la vista en esta pantalla.
+
+
+### 30/07/2017
+* **¿En que se trabajo Ayer?** : Se corrigieron errores en la pantalla de modificación de costos de créditos.
+
+* **¿En que se va a trabajar hoy?**: Hoy se trabajará en la funcionalidad y detalles visuales de la pantalla de administración de logros.
+
+* **¿Que dificultades/problemas hubo?**: Inconvenientes con el mensaje de feedback al admin al editar el costo de los créditos.
+
+
