@@ -263,3 +263,17 @@ Retoques visuales generales en las pantallas diseñadas. Se modificó la navbar 
 * **¿Que dificultades/problemas hubo?**: Inconvenientes con el mensaje de feedback al admin al editar el costo de los créditos.
 
 
+### 01/08/2017
+* **¿En que se trabajo Ayer?** : Se avanzó con el desarrollo de la historia de administración de logros.
+
+* **¿En que se va a trabajar hoy?**: Se trabajará en las historias de administracion de logros y categorias, asi como tambien en las de reportes.
+
+* **¿Que dificultades/problemas hubo?**: Problemas con el calendario del reporte de ganancias.
+
+
+### 02/08/2017
+* **¿En que se trabajo Ayer?** : Se arreglaron errores en la pantalla de logros y reporte de ganancias. Se termino con la funcionalidad de la pantalla de administracion de categorias y se arreglo el buscador para que no sea case sensitive.
+
+* **¿En que se va a trabajar hoy?**: Se prepararán los datos de ejemplo para la base de datos para poder llevar a cabo la demo. Se realizaran testeos generales del sistema.
+
+* **¿Que dificultades/problemas hubo?**: Al realizar testeos se encotraron distintos bugs de validación.
